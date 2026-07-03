@@ -1,0 +1,37 @@
+Job Application Tracker -- install.bat
+Started: Fri 07/03/2026  9:57:18.99
+Working dir: T:\Development\Job Tracker\job_tracker_v1.4.9
+Args: 
+
+=== Phase 1: Locating Python interpreter ===
+Python 3.14.4
+Executable: C:\Users\bdbut\AppData\Local\Python\pythoncore-3.14-64\python.exe
+=== Phase 2: Verifying project files ===
+=== Phase 3: Setting up virtual environment ===
+Python 3.14.4
+=== Phase 4: Dependencies ===
+Requirement already satisfied: PySide6>=6.5.0 in .\.venv\Lib\site-packages (from -r requirements.txt (line 1)) (6.11.1)
+Requirement already satisfied: python-docx>=1.0.0 in .\.venv\Lib\site-packages (from -r requirements.txt (line 2)) (1.2.0)
+Requirement already satisfied: pypdf>=4.0.0 in .\.venv\Lib\site-packages (from -r requirements.txt (line 3)) (6.13.3)
+Requirement already satisfied: requests>=2.31.0 in .\.venv\Lib\site-packages (from -r requirements.txt (line 4)) (2.34.2)
+Requirement already satisfied: beautifulsoup4>=4.12.0 in .\.venv\Lib\site-packages (from -r requirements.txt (line 5)) (4.15.0)
+Requirement already satisfied: shiboken6==6.11.1 in .\.venv\Lib\site-packages (from PySide6>=6.5.0->-r requirements.txt (line 1)) (6.11.1)
+Requirement already satisfied: PySide6_Essentials==6.11.1 in .\.venv\Lib\site-packages (from PySide6>=6.5.0->-r requirements.txt (line 1)) (6.11.1)
+Requirement already satisfied: PySide6_Addons==6.11.1 in .\.venv\Lib\site-packages (from PySide6>=6.5.0->-r requirements.txt (line 1)) (6.11.1)
+Requirement already satisfied: lxml>=3.1.0 in .\.venv\Lib\site-packages (from python-docx>=1.0.0->-r requirements.txt (line 2)) (6.1.1)
+Requirement already satisfied: typing_extensions>=4.9.0 in .\.venv\Lib\site-packages (from python-docx>=1.0.0->-r requirements.txt (line 2)) (4.15.0)
+Requirement already satisfied: charset_normalizer<4,>=2 in .\.venv\Lib\site-packages (from requests>=2.31.0->-r requirements.txt (line 4)) (3.4.7)
+Requirement already satisfied: idna<4,>=2.5 in .\.venv\Lib\site-packages (from requests>=2.31.0->-r requirements.txt (line 4)) (3.18)
+Requirement already satisfied: urllib3<3,>=1.26 in .\.venv\Lib\site-packages (from requests>=2.31.0->-r requirements.txt (line 4)) (2.7.0)
+Requirement already satisfied: certifi>=2023.5.7 in .\.venv\Lib\site-packages (from requests>=2.31.0->-r requirements.txt (line 4)) (2026.6.17)
+Requirement already satisfied: soupsieve>=1.6.1 in .\.venv\Lib\site-packages (from beautifulsoup4>=4.12.0->-r requirements.txt (line 5)) (2.8.4)
+=== Phase 5: Pre-flight import test ===
+Python: 3.14.4 (tags/v3.14.4:23116f9, Apr  7 2026, 14:10:54) [MSC v.1944 64 bit (AMD64)]
+PySide6: 6.11.1
+QtWidgets: ok
+requests: 2.34.2
+beautifulsoup4: ok
+python-docx: ok
+All critical imports OK
+=== Phase 6: Smoke test ===
+=== Launching (debug=0) ===
