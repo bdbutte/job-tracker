@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Brian Butte. All rights reserved.
+
 """Resume tab.
 
 A list of resume documents the user has imported. Layout:

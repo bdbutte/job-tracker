@@ -1,3 +1,5 @@
+<!-- Copyright (c) 2026 Brian Butte. All rights reserved. -->
+
 # Job Application Tracker
 
 A Windows 11 desktop tool for organising a job search. Scans folders of
@@ -137,14 +139,14 @@ For a silent launcher that doesn't keep a console window around, use
 ## Filename conventions for scanned documents
 
 The tool is case-insensitive and tolerates an optional initial /
-"Butte" prefix on CVs and cover letters.
+"Doe" prefix on CVs and cover letters.
 
 | Document type             | Pattern                                                       | Example                                                  |
 | ------------------------- | ------------------------------------------------------------- | -------------------------------------------------------- |
-| CV                        | `[Initial] Butte CV - {Job Title} - {Company}.docx`           | `B Butte CV - Senior Engineer - Acme Corp.docx`          |
-| CV (no initial)           | `Butte CV - {Job Title} - {Company}.docx`                     | `Butte CV - Senior Engineer - Acme Corp.docx`            |
-| Cover Letter              | `[Initial] Butte Cover Letter - {Job Title} - {Company}.docx` | `B Butte Cover Letter - Senior Engineer - Acme Corp.docx`|
-| Cover Letter (short form) | `[Initial] Butte CL - {Job Title} - {Company}.docx`           | `B Butte CL - Senior Engineer - Acme Corp.docx`          |
+| CV                        | `[Initial] Doe CV - {Job Title} - {Company}.docx`           | `J Doe CV - Senior Engineer - Acme Corp.docx`          |
+| CV (no initial)           | `Doe CV - {Job Title} - {Company}.docx`                     | `Doe CV - Senior Engineer - Acme Corp.docx`            |
+| Cover Letter              | `[Initial] Doe Cover Letter - {Job Title} - {Company}.docx` | `J Doe Cover Letter - Senior Engineer - Acme Corp.docx`|
+| Cover Letter (short form) | `[Initial] Doe CL - {Job Title} - {Company}.docx`           | `J Doe CL - Senior Engineer - Acme Corp.docx`          |
 | Fit Assessment            | `Fit Assessment - {Job Title} - {Company}.docx`               | `Fit Assessment - Senior Engineer - Acme Corp.docx`      |
 | Fit Assessment (no title) | `Fit Assessment - {Company}.docx`                             | `Fit Assessment - Acme Corp.docx`                        |
 
@@ -226,3 +228,7 @@ job_tracker/
 ├── requirements.txt
 └── README.md               # this file
 ```
+
+---
+
+_Copyright &copy; 2026 Brian Butte. All rights reserved._

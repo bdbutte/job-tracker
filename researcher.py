@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Brian Butte. All rights reserved.
+
 """Best-effort web research for company information.
 
 Uses public, no-key endpoints:

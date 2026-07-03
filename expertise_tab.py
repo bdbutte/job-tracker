@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Brian Butte. All rights reserved.
+
 """Expertise tab -- manage domain expertise documents.
 
 Layout::

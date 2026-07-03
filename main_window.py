@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Brian Butte. All rights reserved.
+
 """Main window: Applications and Settings tabs."""
 from __future__ import annotations
 
@@ -1334,10 +1336,10 @@ class SettingsTab(QWidget):
         layout.addWidget(self._section_label("Recognised filename formats"))
         info = QLabel(
             "<b>CV:</b> "
-            "<i>“B Butte CV - {Job Title} - {Company}.docx”</i> "
-            "(also <i>“Butte CV - …”</i> or <i>“CV - …”</i>)<br>"
+            "<i>“J Doe CV - {Job Title} - {Company}.docx”</i> "
+            "(also <i>“Doe CV - …”</i> or <i>“CV - …”</i>)<br>"
             "<b>Cover Letter:</b> "
-            "<i>“B Butte Cover Letter - {Job Title} - {Company}.docx”</i> "
+            "<i>“J Doe Cover Letter - {Job Title} - {Company}.docx”</i> "
             "(also <i>“CL - …”</i>)<br>"
             "<b>Fit Assessment:</b> "
             "<i>“Fit Assessment - {Job Title} - {Company}.docx”</i><br>"

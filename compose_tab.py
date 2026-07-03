@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Brian Butte. All rights reserved.
+
 """Compose tab.
 
 Builds a single markdown file the user can paste into an LLM. Has three
@@ -1085,16 +1087,16 @@ class ComposeTab(QWidget):
 
         Mirrors the CV / Cover Letter / Fit Assessment convention the
         scanner recognises -- ``<prefix> Prompt - <title> - <company>``
-        with title first, company second. The "B Butte Prompt" prefix
-        is kept from the historical placeholder so a user's existing
-        muscle memory and any sort orders in their file browser stay
-        consistent.
+        with title first, company second. The "J Doe Prompt" prefix
+        is a placeholder name stem; the scanner matches any leading
+        words, so this only affects the default filename, not whether
+        files are recognised later.
 
         Falls back gracefully when one or both fields are blank:
-            both:        ``B Butte Prompt - <title> - <company>.md``
-            company:     ``B Butte Prompt - <company>.md``
-            title:       ``B Butte Prompt - <title>.md``
-            neither:     ``B Butte Prompt.md``
+            both:        ``J Doe Prompt - <title> - <company>.md``
+            company:     ``J Doe Prompt - <company>.md``
+            title:       ``J Doe Prompt - <title>.md``
+            neither:     ``J Doe Prompt.md``
 
         The caller still sanitises the filename for illegal characters
         (Windows: ``< > : " / \\ | ? *`` plus control chars) so we
@@ -1109,12 +1111,12 @@ class ComposeTab(QWidget):
         title = (jd_title or "").strip()
         company = (jd_company or "").strip()
         if title and company:
-            return f"B Butte Prompt - {title} - {company}.md"
+            return f"J Doe Prompt - {title} - {company}.md"
         if company:
-            return f"B Butte Prompt - {company}.md"
+            return f"J Doe Prompt - {company}.md"
         if title:
-            return f"B Butte Prompt - {title}.md"
-        return "B Butte Prompt.md"
+            return f"J Doe Prompt - {title}.md"
+        return "J Doe Prompt.md"
 
     def _generate_md(self) -> None:
         # The prompt body comes from the currently-selected library
@@ -1175,7 +1177,7 @@ class ComposeTab(QWidget):
         # Assessment convention recognised by the scanner -- title
         # first, then company. When either is missing we degrade
         # gracefully (Fit Assessment-style "Prompt - <company>",
-        # the bare "B Butte Prompt" when neither is set).
+        # the bare "J Doe Prompt" when neither is set).
         default_name = self._suggest_filename(jd_title, jd_company)
         # If the user configured a default output directory in
         # Settings, pre-fill the dialog with that path. Otherwise Qt

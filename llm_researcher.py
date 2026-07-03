@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Brian Butte. All rights reserved.
+
 """LLM-driven research alternative.
 
 When the user has configured a provider + API key in Settings, this

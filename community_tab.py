@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Brian Butte. All rights reserved.
+
 """Community tab.
 
 Two side-by-side panels managing two tables: ``accomplishments`` and

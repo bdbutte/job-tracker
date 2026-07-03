@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Brian Butte. All rights reserved.
+
 """Reputation tab -- manage talking-point snippets.
 
 Layout::

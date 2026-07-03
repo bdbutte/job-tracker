@@ -1,3 +1,5 @@
+<!-- Copyright (c) 2026 Brian Butte. All rights reserved. -->
+
 # Installation Guide
 
 This document covers the **automated installer** (`install.bat`) for the
@@ -197,3 +199,7 @@ closes.
 Nothing is installed system-wide. Uninstalling is a matter of deleting
 the project folder and, optionally, the `JobTracker` folder under
 `%LOCALAPPDATA%`.
+
+---
+
+_Copyright &copy; 2026 Brian Butte. All rights reserved._

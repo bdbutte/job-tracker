@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Brian Butte. All rights reserved.
+
 """Domain expertise management.
 
 A Domain is a body of background information (competencies, titles,

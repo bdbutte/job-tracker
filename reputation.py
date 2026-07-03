@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Brian Butte. All rights reserved.
+
 """Reputation snippet management.
 
 A "reputation snippet" is a one-liner the user has accumulated for use

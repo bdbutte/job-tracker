@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Brian Butte. All rights reserved.
+
 """Central application stylesheet.
 
 A single QSS sheet applied at startup via QApplication.setStyleSheet().

@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Brian Butte. All rights reserved.
+
 """Entry point for the Job Application Tracker.
 
 Logging is set up *before* anything else so that any failure during the

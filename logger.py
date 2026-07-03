@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Brian Butte. All rights reserved.
+
 """Logging setup for the Job Application Tracker.
 
 This module is intentionally stdlib-only and has no project dependencies, so
@@ -28,7 +30,7 @@ from typing import Optional
 
 # Bumped every time the diagnostic plumbing changes. Logged at startup so
 # we can confirm the user is actually running the latest code.
-VERSION = "1.4.9"
+VERSION = "1.4.10"
 
 
 # Module-level state so other modules can ask for the current log path.

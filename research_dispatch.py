@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Brian Butte. All rights reserved.
+
 """Unified dispatcher that picks between LLM and scrape research.
 
 Centralising the decision in one place keeps the workers and any

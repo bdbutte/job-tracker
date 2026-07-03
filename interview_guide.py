@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Brian Butte. All rights reserved.
+
 """Interview-guide IO: read source documents, write the generated .docx.
 
 Two responsibilities:

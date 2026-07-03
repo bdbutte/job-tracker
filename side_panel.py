@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Brian Butte. All rights reserved.
+
 """Side panel that shows the full detail for a selected application.
 
 The panel is broken into three sections:

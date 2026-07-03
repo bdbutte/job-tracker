@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Brian Butte. All rights reserved.
+
 """SQLite data store for the Job Application Tracker."""
 import json
 import os
@@ -2013,7 +2015,7 @@ def upsert_document(
     Match is case-insensitive on company and job_title and tolerant of
     whitespace variation: "Acme Corp" matches "ACME Corp" matches
     "Acme  Corp" (double space). This means a scan of a file named
-    "B Butte CV - Senior Engineer - acme corp.docx" merges into a row
+    "J Doe CV - Senior Engineer - acme corp.docx" merges into a row
     the user previously created on Compose with company "Acme Corp"
     and title "Senior Engineer" -- no duplicate.
 

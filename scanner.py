@@ -1,17 +1,19 @@
+# Copyright (c) 2026 Brian Butte. All rights reserved.
+
 """Directory scanning and filename parsing for the Job Application Tracker.
 
 Recognised filename patterns (case-insensitive):
 
 CV:
-    "<initial> Butte CV - <job title> - <company>.docx"
-    "Butte CV - <job title> - <company>.docx"
+    "<initial> Doe CV - <job title> - <company>.docx"
+    "Doe CV - <job title> - <company>.docx"
     "CV - <job title> - <company>.docx"
     (any leading "<word/space>* CV - ..." form works)
 
 Cover Letter (same flexible prefix as CV):
-    "<initial> Butte Cover Letter - <job title> - <company>.docx"
+    "<initial> Doe Cover Letter - <job title> - <company>.docx"
     "Cover Letter - <job title> - <company>.docx"
-    "<initial> Butte CL - <job title> - <company>.docx"
+    "<initial> Doe CL - <job title> - <company>.docx"
     "CL - <job title> - <company>.docx"
 
 Fit Assessment:

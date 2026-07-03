@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Brian Butte. All rights reserved.
+
 """Qt table model for the applications list."""
 from __future__ import annotations
 

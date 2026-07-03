@@ -1,3 +1,5 @@
+# Copyright (c) 2026 Brian Butte. All rights reserved.
+
 """Resume document management.
 
 A resume here is just a name + source path + the document's plain-text
